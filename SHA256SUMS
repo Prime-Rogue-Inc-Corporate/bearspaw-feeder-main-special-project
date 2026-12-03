@@ -46,6 +46,14 @@ edc0d7deb20e517475a0353db918f0b30f2398c531204d81e7417a6f057a6c43  raw/city/daily
 1d89e8b114d645f0b514f2d689fcb4838e2228da6f861612188e25e8d138010a  raw/city/daily-demand/2026-11-24T0219Z-daily-demand-nov-22.png
 c494168a5d6893679fbb4dfab7706fbfa85535af88763ff6507a5fe2fc12e590  raw/city/daily-demand/2026-11-24T2356Z-daily-demand-nov-23.jpg
 4a8be263b939a21cbed1e92b4e9c2ebd62e076f461fc3796af529b90ffff8024  raw/city/daily-demand/2026-11-25T2341Z-daily-demand-nov-24.jpg
+7d9f180923b66bb376fc9dcb68808c32913387cbe2789898ac5eec5f003d5412  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-dec-1.jpg
+9ebc584d28eb95003899a9b5dd3a94a22771d582a9fc700e81530aed4dc22836  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-dec-2.jpg
+8a11f038e1751aab370d9e4caa82ba44b571060ac49be936f460a01b5dac3719  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-25.jpg
+0e5f403091853b58ba3f5478057ab30cacbbaccf575bee53cae5ea9be2bd006a  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-26.jpg
+d4e9a99bc4e23e391bb3198250561018a0298de6a88104bfa9787b8d583a9013  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-27.jpg
+617dfc1aec6faf09ed7c38ac7186455357d2e50cc5807bfc552cbc77766f78e3  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-28.jpg
+0237def5b9786b9f360ff208e06d1faf0a46eae3bcc1134516d8bc0e1ff34ae7  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-29.jpg
+f0665a63a40bd4b5b29e958aebd02d9add72f4ec85204eaf7c084f625dda4256  raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-30.jpg
 826a3dc5423ac20c1c462866c27291e52b0b8b18742dcad896e081b55d83fe06  raw/city/newsroom/2026-11-07T1149Z-nov4-restrictions.html
 0bf7ecfba56200db5333b04659034dfcad7d730f38daf2878b86b0baafdefbb4  raw/city/newsroom/2026-11-07T1154Z-2026-10-95pct-installation.html
 54ca99ef9acf8db7e0bc9e3f832c056ed02e718a8a421ef68ca19d0e15f29807  raw/city/newsroom/2026-11-07T1154Z-2026-11-02-get-ready.html
@@ -73,7 +81,7 @@ da8325cc7fb957b0147c8031cbd59ac50ae825135ffcd6cb22720f6cf62003b2  raw/eccc/clima
 0b759e5942465a247af88b622e1acb1788c235db84d49b4618bbd28f06964171  raw/eccc/climate-daily/50430-calgary-intl-a/2026-11-09T0648Z-daily-2024.csv
 c5941270360b131ee6cb0b9890bb980ef29ff8f09ad2599e209e66a9cf0a2e31  raw/eccc/climate-daily/50430-calgary-intl-a/2026-11-09T0648Z-daily-2025.csv
 db3ab522978d4783ac7aa186e760c4d18c20c7e1eaa323cb65d0cff98704664e  raw/eccc/climate-daily/50430-calgary-intl-a/2026-11-09T0648Z-daily-2026.csv
-e0062a1ae1989af307c0815e1db7cdf98d1a4650bf20850776d236dac2fd4d07  raw/fetch-log.jsonl
+fe41afb706cafd5541c00ec15bff353994bbf4658ec895b4d66879dab7696071  raw/fetch-log.jsonl
 25f96d5bd98af9ee84b152cb2c15bb14afcc31d4da24224921e754fb218bb927  raw/msa/2026-11-11T0917Z-January-and-April-2024-Event-Report.pdf
 f2613eb95d670396dbb3ad0112e6a7b1c00c58e03b556e68343f82dc609266d4  raw/opendata/35ra-9556/2026-11-07T1149Z-traffic-incidents-latest.csv
 c681e2dc35904c09dbb6fdb927a29d9ecc2412bf9fe98ca55302dd8dcb155616  raw/opendata/3x6m-4vs7/2026-11-07T1152Z-newsroom-latest.csv

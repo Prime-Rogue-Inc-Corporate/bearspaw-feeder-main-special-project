@@ -22,10 +22,11 @@
    "status": "confirmed"
   },
   "SHA256SUMS": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:39:57Z",
    "sha256": "80ea22dd84ab573b5d802841830b8df2070d1309960d845acac48065beeaae2d",
    "stamped_utc": "2026-12-03T17:22:42Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/aeso/eea-events/2026-11-11T0917Z-EEA-Events-2006-Nov_21_2024.xlsx": {
    "bitcoin_block": 975429,
@@ -343,52 +344,60 @@
    "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-dec-1.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:39:59Z",
    "sha256": "7d9f180923b66bb376fc9dcb68808c32913387cbe2789898ac5eec5f003d5412",
    "stamped_utc": "2026-12-03T17:22:28Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-dec-2.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:01Z",
    "sha256": "9ebc584d28eb95003899a9b5dd3a94a22771d582a9fc700e81530aed4dc22836",
    "stamped_utc": "2026-12-03T17:22:29Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-25.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:03Z",
    "sha256": "8a11f038e1751aab370d9e4caa82ba44b571060ac49be936f460a01b5dac3719",
    "stamped_utc": "2026-12-03T17:22:30Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-26.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:04Z",
    "sha256": "0e5f403091853b58ba3f5478057ab30cacbbaccf575bee53cae5ea9be2bd006a",
    "stamped_utc": "2026-12-03T17:22:32Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-27.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:07Z",
    "sha256": "d4e9a99bc4e23e391bb3198250561018a0298de6a88104bfa9787b8d583a9013",
    "stamped_utc": "2026-12-03T17:22:33Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-28.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:09Z",
    "sha256": "617dfc1aec6faf09ed7c38ac7186455357d2e50cc5807bfc552cbc77766f78e3",
    "stamped_utc": "2026-12-03T17:22:35Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-29.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:12Z",
    "sha256": "0237def5b9786b9f360ff208e06d1faf0a46eae3bcc1134516d8bc0e1ff34ae7",
    "stamped_utc": "2026-12-03T17:22:36Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/daily-demand/2026-12-03T1721Z-daily-demand-nov-30.jpg": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:15Z",
    "sha256": "f0665a63a40bd4b5b29e958aebd02d9add72f4ec85204eaf7c084f625dda4256",
    "stamped_utc": "2026-12-03T17:22:38Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/city/newsroom/2026-11-07T1149Z-nov4-restrictions.html": {
    "bitcoin_block": 974935,
@@ -580,10 +589,11 @@
    "status": "confirmed"
   },
   "raw/fetch-log.jsonl": {
-   "bitcoin_block": null,
+   "bitcoin_block": 978651,
+   "confirmed_seen_utc": "2026-12-04T09:40:18Z",
    "sha256": "fe41afb706cafd5541c00ec15bff353994bbf4658ec895b4d66879dab7696071",
    "stamped_utc": "2026-12-03T17:22:40Z",
-   "status": "pending"
+   "status": "confirmed"
   },
   "raw/msa/2026-11-11T0917Z-January-and-April-2024-Event-Report.pdf": {
    "bitcoin_block": 975429,

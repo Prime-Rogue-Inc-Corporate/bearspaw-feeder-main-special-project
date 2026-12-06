@@ -22,11 +22,10 @@
    "status": "confirmed"
   },
   "SHA256SUMS": {
-   "bitcoin_block": 978935,
-   "confirmed_seen_utc": "2026-12-06T02:19:30Z",
-   "sha256": "4292ce7ef4299735b37cf740613ef54adbca91e3bac0fbe83052c0b50dfe45c9",
-   "stamped_utc": "2026-12-05T22:23:21Z",
-   "status": "confirmed"
+   "bitcoin_block": null,
+   "sha256": "3b154a6d7e2de625506490e41aac45d237d1c01c83f0724c279f77263c378793",
+   "stamped_utc": "2026-12-06T22:24:46Z",
+   "status": "pending"
   },
   "raw/aeso/eea-events/2026-11-11T0917Z-EEA-Events-2006-Nov_21_2024.xlsx": {
    "bitcoin_block": 975429,
@@ -413,6 +412,12 @@
    "stamped_utc": "2026-12-05T22:23:17Z",
    "status": "confirmed"
   },
+  "raw/city/daily-demand/2026-12-06T2224Z-daily-demand-dec-5.jpg": {
+   "bitcoin_block": null,
+   "sha256": "81747a4ac434b575f5246834609d45fe57321a0955a197811509410c4e9636a8",
+   "stamped_utc": "2026-12-06T22:24:43Z",
+   "status": "pending"
+  },
   "raw/city/newsroom/2026-11-07T1149Z-nov4-restrictions.html": {
    "bitcoin_block": 974935,
    "confirmed_seen_utc": "2026-11-07T17:44:53Z",
@@ -603,11 +608,10 @@
    "status": "confirmed"
   },
   "raw/fetch-log.jsonl": {
-   "bitcoin_block": 978935,
-   "confirmed_seen_utc": "2026-12-06T02:19:34Z",
-   "sha256": "ef0cdbc55e3b329426b5bdbd397ad0c1a3bb80e81d9b0a5c548b2835e6c7513a",
-   "stamped_utc": "2026-12-05T22:23:20Z",
-   "status": "confirmed"
+   "bitcoin_block": null,
+   "sha256": "6d8149a0178e9c257c1ab28e0eee541a4556b9ccebf153f7ef3519b259a8435d",
+   "stamped_utc": "2026-12-06T22:24:45Z",
+   "status": "pending"
   },
   "raw/msa/2026-11-11T0917Z-January-and-April-2024-Event-Report.pdf": {
    "bitcoin_block": 975429,
@@ -3309,6 +3313,22 @@
    "proof": "proofs/SHA256SUMS.bf5771d3bc02.ots",
    "sha256": "bf5771d3bc027a9f17dee18317b71052998f714d30104111db7c0f69306e9d5c",
    "stamped_utc": "2026-12-04T22:36:33Z",
+   "status": "confirmed"
+  },
+  {
+   "bitcoin_block": 978935,
+   "path": "raw/fetch-log.jsonl",
+   "proof": "proofs/raw/fetch-log.jsonl.ef0cdbc55e3b.ots",
+   "sha256": "ef0cdbc55e3b329426b5bdbd397ad0c1a3bb80e81d9b0a5c548b2835e6c7513a",
+   "stamped_utc": "2026-12-05T22:23:20Z",
+   "status": "confirmed"
+  },
+  {
+   "bitcoin_block": 978935,
+   "path": "SHA256SUMS",
+   "proof": "proofs/SHA256SUMS.4292ce7ef429.ots",
+   "sha256": "4292ce7ef4299735b37cf740613ef54adbca91e3bac0fbe83052c0b50dfe45c9",
+   "stamped_utc": "2026-12-05T22:23:21Z",
    "status": "confirmed"
   }
  ]
